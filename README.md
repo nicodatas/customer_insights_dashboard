@@ -12,7 +12,7 @@ This project explores a public, cross-sectional customer shopping dataset to des
 
 ## Dashboard preview
 
-![Customer Insights Dashboard](assets/pasted-image.jpeg)
+![Customer Insights Dashboard](assets/dashboard-preview.jpeg)
 
 ## Dataset
 

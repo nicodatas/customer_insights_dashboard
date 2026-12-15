@@ -39,7 +39,7 @@ The source records are not a transaction-level dataset. The recorded purchase am
 
 - 3.9K customer records
 - $59.76 average recorded purchase amount
-- 3.75 average review rating (after the documented missing-value treatment; verify the report's exact calculation)
+- 3.75 average review rating (verified from dataset after category-median imputation of 37 missing ratings)
 - 27% subscription status = Yes
 - Clothing has the highest recorded purchase amount among categories
 - Interactive filters for subscription status, gender, category, shipping type, and related customer attributes
